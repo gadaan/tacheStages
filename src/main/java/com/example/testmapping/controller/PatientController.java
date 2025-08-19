@@ -9,7 +9,6 @@ import org.springframework.web.bind.annotation.*;
 @RequestMapping("/patients")
 public class PatientController {
 
-
     private final PatientService patientService;
 
     public PatientController(PatientService patientService) {
@@ -18,6 +17,7 @@ public class PatientController {
 
     @GetMapping("/test")
     public PatientDTO testMapping() {
-        Patient patient = new Patient(1L, "Mohamed");
+        Patient patient = new Patient();
         return patientService.convertirPatientVersDTO(patient);
     }
+}

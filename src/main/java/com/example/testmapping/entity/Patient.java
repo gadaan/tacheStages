@@ -1,7 +1,5 @@
 package com.example.testmapping.entity;
 
-import jakarta.persistence.*;
-
 public class Patient {
     private String nom;
     private String prenom;
